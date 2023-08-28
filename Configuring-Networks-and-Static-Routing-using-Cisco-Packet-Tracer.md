@@ -31,3 +31,6 @@ Turn off the router then drag and drop the HWIC-2T. HWIC-2T is a Cisco 2-Port Se
 **PDU List Window:**
 
 Displays the communication of devices from all networks with each other.
+
+![image](https://github.com/RagulKrishnan21/Configuring_Networks_and_Static_Routing_using_Cisco_Packet_Tracer/assets/140303514/a235357b-be98-4a3f-aaf3-bbc2f041123f)
+
